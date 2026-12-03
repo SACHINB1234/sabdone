@@ -1,0 +1,5 @@
+#!/usr/bin/env php
+<?php
+
+chdir(__DIR__.'/sabdone_core');
+require __DIR__.'/sabdone_core/artisan';

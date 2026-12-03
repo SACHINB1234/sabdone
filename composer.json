@@ -1,0 +1,56 @@
+{
+  "$schema": "https://getcomposer.org/schema.json",
+  "name": "sabdone/platform",
+  "type": "project",
+  "description": "SabDone travel and spiritual experiences platform",
+  "license": "proprietary",
+  "require": {
+    "php": "^8.2",
+    "laravel/framework": "^12.0",
+    "laravel/tinker": "^2.10"
+  },
+  "require-dev": {
+    "fakerphp/faker": "^1.23",
+    "laravel/pail": "^1.1",
+    "laravel/pint": "^1.13",
+    "laravel/sail": "^1.26",
+    "mockery/mockery": "^1.6",
+    "nunomaduro/collision": "^8.1",
+    "phpunit/phpunit": "^11.0.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "sabdone_core/app/",
+      "Database\\Factories\\": "sabdone_core/database/factories/",
+      "Database\\Seeders\\": "sabdone_core/database/seeders/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "sabdone_core/tests/"
+    }
+  },
+  "scripts": {
+    "post-autoload-dump": [
+      "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+      "@php artisan package:discover --ansi"
+    ],
+    "post-root-package-install": [
+      "@php -r \"file_exists('sabdone_core/.env') || copy('sabdone_core/.env.example', 'sabdone_core/.env');\""
+    ]
+  },
+  "config": {
+    "vendor-dir": "sabdone_core/vendor",
+    "platform": {
+      "php": "8.2.0"
+    },
+    "optimize-autoloader": true,
+    "preferred-install": "dist",
+    "sort-packages": true,
+    "allow-plugins": {
+      "php-http/discovery": true
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /account
+Disallow: /super-admin
+Disallow: /admin
+Disallow: /cms-panel
+Disallow: /seo-panel
+Disallow: /qc-panel
+Disallow: /bdm-panel
+Disallow: /hotel-erp
+Disallow: /temple-erp
+Disallow: /scanner-portal
+Disallow: /support-desk
+Sitemap: https://sabdone.com/sitemap.xml
